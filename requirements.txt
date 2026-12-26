@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.1
+numba==0.61.0
+statsmodels==0.14.4
+matplotlib==3.9.2
+arch==8.0.0
+pytest==8.3.5
